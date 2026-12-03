@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "chorechart-md",
+  "displayName": "Chore Chart",
+  "version": "0.1.0",
+  "description": "Turn a short JSON file into chore and reward charts kids actually use. Print-ready A4 and Letter pages, five themes. Install: /plugin marketplace add isatimur/chorechart-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/chorechart-md/",
+  "repository": "https://github.com/isatimur/chorechart-md",
+  "license": "MIT",
+  "keywords": ["chore-chart", "family", "kids", "print", "agent-skill", "claude-code", "claude-skill"]
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/chorechart-md/main/schema/chorechart-md.schema.json",
+  "title": "مهام بيتنا",
+  "subtitle": "ضع علامة عند إنهاء كل مهمة",
+  "lang": "ar",
+  "theme": "nordic",
+  "paper": "a4",
+  "weekStart": "sat",
+  "weekOf": "2026-03-07",
+  "people": [
+    { "name": "ليلى", "goal": 10, "prize": "نزهة في الحديقة" },
+    { "name": "عمر", "goal": 10, "prize": "نزهة في الحديقة" }
+  ],
+  "chores": [
+    { "name": "ترتيب السرير", "icon": "bed" },
+    { "name": "غسل الأطباق", "icon": "dishes", "points": 2, "rotate": true, "days": "weekdays" },
+    { "name": "سقي النباتات", "icon": "plants", "points": 2, "rotate": true, "days": ["sun", "wed"] },
+    { "name": "إطعام القطة", "icon": "pet", "points": 2, "days": "daily", "rotate": true }
+  ],
+  "labels": {
+    "week": "الأسبوع",
+    "pts": "نقاط",
+    "weekOf": "أسبوع",
+    "total": "المجموع",
+    "earned": "المكتسب",
+    "goal": "الهدف",
+    "prize": "الجائزة",
+    "reward": "المكافأة",
+    "rest": "أسبوع راحة",
+    "stars": "النجوم",
+    "starChart": "نجوم {name}"
+  }
+}

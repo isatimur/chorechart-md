@@ -1,0 +1,19 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/chorechart-md/main/schema/chorechart-md.schema.json",
+  "title": "Flat 4 rota",
+  "subtitle": "Four people, four jobs. Do yours by Sunday night.",
+  "theme": "minimal",
+  "paper": "a4",
+  "weekStart": "mon",
+  "weekOf": "2026-03-02",
+  "weeks": 2,
+  "people": [{ "name": "Jo" }, { "name": "Kai" }, { "name": "Rue" }, { "name": "Tamsin" }],
+  "chores": [
+    { "name": "Bathroom", "icon": "bath", "points": 3, "days": ["sat"], "rotate": true },
+    { "name": "Kitchen surfaces and hob", "icon": "cook", "points": 3, "days": ["sun"], "rotate": true },
+    { "name": "Hoover the halls", "icon": "sweep", "points": 2, "days": ["wed"], "rotate": true },
+    { "name": "Bins and recycling", "icon": "recycle", "points": 2, "days": ["tue", "fri"], "rotate": true },
+    { "name": "Kitchen towels wash", "icon": "laundry", "days": ["thu"] },
+    { "name": "Water the plants", "icon": "plants", "days": ["mon", "thu"], "who": "Rue" }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/chorechart-md/main/schema/chorechart-md.schema.json",
+  "title": "Swap and share",
+  "subtitle": "Every week the jobs move along. Fair for both of you.",
+  "theme": "nordic",
+  "paper": "letter",
+  "weekStart": "sun",
+  "weekOf": "2026-03-01",
+  "weeks": 2,
+  "people": [
+    { "name": "Ava", "goal": 20, "prize": "Ice cream trip" },
+    { "name": "Ben", "goal": 20, "prize": "Ice cream trip" }
+  ],
+  "chores": [
+    { "name": "Empty the dishwasher", "icon": "dishes", "points": 2, "days": "weekdays", "rotate": true },
+    { "name": "Walk the dog", "icon": "pet", "points": 2, "days": "daily", "rotate": true },
+    { "name": "Sort the recycling", "icon": "recycle", "points": 3, "days": ["wed", "sun"], "rotate": true },
+    { "name": "Pack my school bag", "icon": "backpack", "days": "weekdays" },
+    { "name": "Tidy my room", "icon": "tidy", "points": 2, "days": ["sat"] }
+  ]
+}

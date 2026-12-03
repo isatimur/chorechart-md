@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "chorechart-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Turn a short JSON file into chore and reward charts kids actually use. Install via /plugin marketplace add isatimur/chorechart-md or npx skills add isatimur/chorechart-md.",
+  "plugins": [
+    {
+      "name": "chorechart-md",
+      "source": "./",
+      "description": "chorechart-md skill: people and chores → JSON → validate → theme previews → print-ready chore charts, cards and star charts.",
+      "homepage": "https://isatimur.github.io/chorechart-md/",
+      "license": "MIT",
+      "keywords": ["chore-chart", "family", "kids", "print", "agent-skill"]
+    }
+  ]
+}

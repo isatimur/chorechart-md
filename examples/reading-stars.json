@@ -1,0 +1,13 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/chorechart-md/main/schema/chorechart-md.schema.json",
+  "title": "Reading mission",
+  "subtitle": "Read for ten minutes. Stick a star. Reach the last box to land.",
+  "theme": "cosmos",
+  "paper": "letter",
+  "people": [
+    { "name": "Wren", "stars": 11 },
+    { "name": "Idris", "stars": 4 }
+  ],
+  "stickers": { "boxes": 30, "prize": "Choose a new book at the shop" },
+  "labels": { "starChart": "{name}’s reading mission" }
+}

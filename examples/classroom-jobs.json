@@ -1,0 +1,20 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/chorechart-md/main/schema/chorechart-md.schema.json",
+  "title": "Class 3B jobs",
+  "subtitle": "Each table team takes a job for the week. On Monday the jobs move on.",
+  "theme": "chalk",
+  "paper": "a4",
+  "weekStart": "mon",
+  "weekOf": "2026-03-02",
+  "weeks": 4,
+  "people": [{ "name": "Owls" }, { "name": "Foxes" }, { "name": "Otters" }, { "name": "Herons" }],
+  "chores": [
+    { "name": "Line leader", "icon": "backpack", "days": "weekdays", "rotate": true },
+    { "name": "Board cleaner", "icon": "tidy", "days": "weekdays", "rotate": true },
+    { "name": "Plant monitor", "icon": "plants", "days": ["mon", "wed", "fri"], "rotate": true },
+    { "name": "Library helper", "icon": "book", "days": "weekdays", "rotate": true },
+    { "name": "Recycling crew", "icon": "recycle", "days": ["tue", "thu"], "who": ["Owls", "Foxes"], "rotate": true },
+    { "name": "Paper hander-out", "icon": "homework", "days": "weekdays", "who": ["Otters", "Herons"], "rotate": true }
+  ],
+  "reward": { "prize": "Team with the most ticks picks the story" }
+}

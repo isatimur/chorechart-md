@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Potty stars</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&amp;family=Nunito:wght@500;700;800&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--page-w:210mm;--page-h:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d8d8d3;display:flex;flex-direction:column;align-items:center;gap:36px;padding:36px 16px}
+.page{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;display:flex;flex-direction:column;
+  font-size:calc(var(--k) * var(--scale, 1) * 10pt);line-height:1.25;background:var(--paper);color:var(--ink);font-family:var(--font-body);
+  box-shadow:0 1px 2px rgba(0,0,0,.1),0 16px 40px rgba(0,0,0,.2);overflow-wrap:anywhere}
+.sheet{position:relative;flex:1 1 auto;min-height:0;display:flex;flex-direction:column;padding:3.4em 3.4em 3em;gap:1.3em}
+.head{position:relative;flex:none;display:flex;align-items:flex-end;justify-content:space-between;gap:1.6em}
+.head-text{min-width:0}
+.title{font-family:var(--font-head);font-size:3em;line-height:1;font-weight:var(--head-w,700)}
+.sub{margin-top:.55em;color:var(--muted);font-size:1.08em}
+.chip{flex:none;text-align:end;font-family:var(--font-head);line-height:1.15}
+.chip b{display:block;font-size:1.25em;font-weight:var(--head-w,700)}
+.chip span{display:block;font-size:.92em;color:var(--muted)}
+.chip .line{display:inline-block;width:9em;height:1.1em;border-bottom:.09em solid var(--ink);vertical-align:bottom}
+.main{flex:1 1 auto;min-height:0;overflow:hidden;display:flex;flex-direction:column;gap:.95em}
+.block{flex:none}
+.row{display:grid;grid-template-columns:minmax(0,1fr) repeat(7,3.15em) 3em;column-gap:.25em;align-items:center}
+.band{min-height:2.8em;padding-bottom:.35em;border-bottom:var(--band-bw,.16em) solid var(--pc)}
+.who{display:flex;align-items:center;gap:.75em;min-width:0}
+.disc{flex:none;width:2.3em;height:2.3em;border-radius:var(--disc-r,50%);background:var(--disc-bg,var(--pc));color:var(--disc-ink,#fff);display:grid;place-items:center;font-family:var(--font-head);font-weight:var(--head-w,700);font-size:1.12em;line-height:1}
+.who-text{min-width:0}
+.name{display:block;font-family:var(--font-head);font-size:1.5em;line-height:1.05;font-weight:var(--head-w,700)}
+.goal{display:block;margin-top:.2em;font-size:.82em;color:var(--muted);line-height:1.15}
+.dh{text-align:center;line-height:1;align-self:end}
+.dn{display:block;font-size:.8em;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+.dd{display:block;margin-top:.2em;font-size:.74em;color:var(--muted);font-variant-numeric:tabular-nums}
+.pth{font-size:.74em;color:var(--muted);text-align:center;align-self:end;text-transform:uppercase;letter-spacing:.05em}
+.chore{min-height:calc(var(--row) * 1em);border-bottom:.05em solid var(--hair)}
+.cn{display:flex;align-items:center;gap:.65em;min-width:0;padding-inline-end:.4em}
+.icon{flex:none;width:1.8em;height:1.8em;color:var(--icon-c,var(--pc))}
+.ic{display:block;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ic .f{fill:var(--ic2,currentColor);fill-opacity:var(--ic-fo,.28)}
+.cname{font-size:1.06em;font-weight:var(--name-w,600);line-height:1.1}
+.cell{display:grid;place-items:center;min-height:100%}
+.box{display:block;width:1.5em;height:1.5em;border:var(--box-bw,.13em) solid var(--box-c,var(--ink));border-radius:var(--box-r,.35em);background:var(--box-bg,transparent)}
+.cell.off::after{content:"";width:.85em;height:.1em;border-radius:1em;background:var(--hair)}
+.pv{text-align:center;font-weight:700;font-size:.98em;font-variant-numeric:tabular-nums}
+.total{min-height:1.85em;background:var(--total-bg,transparent)}
+.total .cn{font-weight:700;font-size:.92em;text-transform:var(--label-case,none);letter-spacing:var(--label-ls,0)}
+.sum{text-align:center;font-size:.9em;color:var(--muted);font-variant-numeric:tabular-nums}
+.total .pv{font-size:1.1em}
+.earned{display:flex;align-items:baseline;gap:.6em;padding-top:.5em;font-size:.9em;color:var(--muted)}
+.earned .line{flex:0 1 11em;min-width:4em;height:1.15em;border-bottom:.08em solid var(--ink)}
+.rest{padding:1em 0;color:var(--muted);font-style:italic}
+.reward{flex:none;margin-top:auto;display:flex;align-items:center;gap:1em;padding:.85em 1.2em;border:var(--reward-bw,.14em) solid var(--accent);background:var(--reward-bg,transparent);border-radius:var(--reward-r,.6em)}
+.reward .icon{width:2.4em;height:2.4em;color:var(--accent)}
+.reward-text{min-width:0;font-size:1.1em;line-height:1.2}
+.reward-text small{display:block;font-size:.72em;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:.2em}
+.reward-text strong{font-family:var(--font-head);font-weight:var(--head-w,700);font-size:1.15em}
+
+/* cards: four to a sheet */
+.layout-cards{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
+.pcard{position:relative;min-height:0;min-width:0;overflow:hidden;display:flex;flex-direction:column;gap:.5em;padding:2.1em 2em 1.7em;font-size:1.02em;box-shadow:0 0 0 .04em var(--cut,var(--hair))}
+.ph{flex:none;display:flex;align-items:center;gap:.7em;padding-bottom:.55em;border-bottom:var(--band-bw,.16em) solid var(--pc)}
+.ph .disc{width:2.5em;height:2.5em}
+.ph .name{font-size:1.5em}
+.ph .wk{display:block;margin-top:.15em;font-size:.82em;color:var(--muted)}
+.prow{display:grid;grid-template-columns:minmax(0,1fr) repeat(7,1.7em);column-gap:.2em;align-items:center;min-height:2.5em;border-bottom:.05em solid var(--hair)}
+.prow.pdays{min-height:0;border:0;color:var(--muted);font-size:.8em;font-weight:700;text-align:center;text-transform:uppercase;padding-top:.2em}
+.prow .icon{width:1.5em;height:1.5em}
+.prow .cn{gap:.5em}
+.prow .cname{font-size:1em}
+.mini{display:block;width:1.35em;height:1.35em;margin:auto;border:var(--box-bw,.13em) solid var(--box-c,var(--ink));border-radius:var(--box-r,.3em);background:var(--box-bg,transparent)}
+.prow .off{display:block;width:.7em;height:.1em;margin:auto;border-radius:1em;background:var(--hair)}
+.ptotal{flex:none;display:flex;justify-content:space-between;gap:.8em;font-size:.9em;color:var(--muted)}
+.ptotal b{color:var(--ink)}
+.stars{flex:none;margin-top:auto}
+.stars h3{font-family:var(--font-head);font-size:1em;font-weight:var(--head-w,700);margin-bottom:.4em}
+.sg{display:grid;grid-template-columns:repeat(var(--sc),1fr);gap:.3em}
+.sbox{aspect-ratio:1;display:grid;place-items:center;border:var(--box-bw,.13em) solid var(--box-c,var(--ink));border-radius:var(--sbox-r,var(--box-r,.3em));font-size:.7em;color:var(--muted);font-variant-numeric:tabular-nums;min-width:0}
+.sbox .starfill{width:72%;height:72%}
+.sbox.done{border-color:var(--star)}
+.sbox.last{border-color:var(--accent);color:var(--accent)}
+.starfill{fill:var(--star);stroke:var(--star-edge,var(--star));stroke-width:1.2;stroke-linejoin:round}
+.pprize{flex:none;margin-top:.5em;font-size:.88em;color:var(--muted)}
+.pprize b{color:var(--ink)}
+
+/* stickers: one big chart per person */
+.who-big{flex:none;display:flex;align-items:center;gap:1.1em}
+.who-big .disc{width:3.8em;height:3.8em;font-size:1.7em}
+.who-big .name{font-size:2.6em}
+.stage{flex:1 1 auto;min-height:0;overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:1.2em}
+.sgrid{display:grid;grid-template-columns:repeat(var(--cols),var(--bs));gap:var(--sg);justify-content:center}
+.sbig{position:relative;width:var(--bs);height:var(--bs);display:grid;place-items:center;border:var(--box-bw,.13em) solid var(--box-c,var(--ink));border-radius:var(--sbig-r,var(--box-r,.5em));background:var(--box-bg,transparent)}
+.sbig .n{position:absolute;bottom:.35em;left:0;right:0;text-align:center;font-size:.9em;color:var(--muted);font-variant-numeric:tabular-nums}
+.sbig .starfill{width:68%;height:68%}
+.sbig.done{border-color:var(--star)}
+.sbig.last{border-color:var(--accent);border-width:calc(var(--box-bw,.13em) * 1.6)}
+.sbig.last .icon{width:62%;height:62%;color:var(--accent)}
+.sbig.last .n{color:var(--accent);font-weight:700}
+
+@media screen{.page{break-inside:avoid}}
+@media print{
+  html,body{width:var(--page-w)}
+  body{background:none;padding:0;display:block}
+  .page{box-shadow:none;break-after:page;page-break-after:always}
+  section.page:last-of-type{break-after:auto;page-break-after:auto}
+}
+/* the theme picker: first page of each theme, scaled down side by side */
+.pv-wrap{display:flex;flex-direction:row;flex-wrap:wrap;justify-content:center;gap:28px}
+.pv-fig{display:flex;flex-direction:column;align-items:center;gap:12px}
+.pv-fig figcaption{font:600 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.pv-fig figcaption span{font-weight:400;color:#5f6368}
+.pv-box{overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.1),0 16px 40px rgba(0,0,0,.2)}
+.pv-box .page{box-shadow:none;transform:scale(var(--pv));transform-origin:0 0}
+@media print{.pv-wrap{display:block}.pv-fig{break-after:page}}
+
+.theme-crayon{--paper:#fffefb;--ink:#241f3d;--muted:#6a6585;--hair:#d9d3ee;--accent:#ff5a4e;--star:#ffbf1f;--star-edge:#e59a00;--ic2:var(--pc);--ic-fo:.3;
+  --font-head:"Baloo 2","Arial Rounded MT Bold","Trebuchet MS",sans-serif;--font-body:"Nunito","Trebuchet MS",system-ui,"Noto Sans Arabic","Noto Sans JP",sans-serif;--head-w:800;--name-w:700;
+  --box-r:.5em;--box-bw:.17em;--box-c:#241f3d;--band-bw:.22em;--reward-bw:.2em;--reward-r:1.1em;--reward-bg:#fff4cf;--cut:#c9c2e6;
+  --p0:#ff5a4e;--p1:#1f9bff;--p2:#27b865;--p3:#a15cf5;--p4:#ff8a1f;--p5:#ff5fa8;--p6:#12b5c9;--p7:#7aa800;--row:2.4}
+.theme-crayon .sheet::before{content:"";position:absolute;inset:0 0 auto 0;height:1.3em;
+  background:linear-gradient(90deg,#ff5a4e 0 16.6%,#ff8a1f 0 33.3%,#ffbf1f 0 50%,#27b865 0 66.6%,#1f9bff 0 83.3%,#a15cf5 0)}
+.theme-crayon .head{margin-top:.6em}
+.theme-crayon .title{font-size:3.5em;line-height:.95;letter-spacing:-.01em;transform:rotate(-1.4deg);transform-origin:left bottom;display:inline-block;
+  background:linear-gradient(transparent 76%,#ffd84d 76% 92%,transparent 92%)}
+.theme-crayon .sub{font-weight:700}
+.theme-crayon .chip{background:#ffd84d;color:#241f3d;padding:.6em 1em .7em;border-radius:1.4em 1em 1.5em 1em;transform:rotate(2.5deg);box-shadow:.2em .25em 0 #241f3d}
+.theme-crayon .chip span{color:#241f3d}
+.theme-crayon .chip .line{border-color:#241f3d}
+.theme-crayon .band{background:color-mix(in srgb,var(--pc) 15%,#fff);border-radius:1.1em 1.1em 0 0;padding:.5em .8em .45em;border-bottom-width:.28em}
+.theme-crayon .disc{border:.17em solid #fff;box-shadow:0 0 0 .13em var(--pc)}
+.theme-crayon .chore{border-bottom:.09em dashed var(--hair);padding:0 .8em}
+.theme-crayon .total{background:color-mix(in srgb,var(--pc) 15%,#fff);border-radius:0 0 1em 1em;padding:0 .8em}
+.theme-crayon .box{background:#fff}
+.theme-crayon .earned{padding-inline:.8em;font-weight:700}
+.theme-crayon .earned .line{border-bottom-style:dotted}
+.theme-crayon .name{font-size:1.65em}
+.theme-crayon .dn{color:var(--pc);filter:brightness(.82)}
+.theme-crayon .cname{font-weight:800}
+.theme-crayon .sbig{border-radius:50%;background:#fff}
+.theme-crayon .sbig.last{background:#fff4cf}
+.theme-crayon .sbox{border-radius:50%}
+.theme-crayon .sbig:nth-child(5n+1){border-color:#ff5a4e}.theme-crayon .sbig:nth-child(5n+2){border-color:#ff8a1f}.theme-crayon .sbig:nth-child(5n+3){border-color:#27b865}.theme-crayon .sbig:nth-child(5n+4){border-color:#1f9bff}.theme-crayon .sbig:nth-child(5n){border-color:#a15cf5}
+.theme-crayon .sbig.last{border-color:#ff5a4e}
+.theme-crayon .pcard{background:#fffefb}
+.theme-crayon .ph{background:color-mix(in srgb,var(--pc) 15%,#fff);border-radius:1em;border-bottom:0;padding:.55em .7em}
+
+</style>
+</head>
+<body>
+<section class="page theme-crayon layout-stickers" style="--w:210mm;--h:297mm;--k:1.0000;--cols:5;--bs:9.20em;--sg:1em;--pc:var(--p0)"><div class="sheet"><header class="head"><div class="head-text"><h1 class="title" dir="auto">Potty stars</h1><p class="sub" dir="auto">One star for every try. Twenty stars and the prize is yours.</p></div></header><div class="who-big"><span class="disc" dir="auto">P</span><strong class="name" dir="auto">Poppy’s star chart</strong></div><div class="stage" data-fit><div class="sgrid"><div class="sbig done"><span class="n">1</span><svg class="starfill" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.2l2.9 6 6.5.9-4.8 4.6 1.2 6.5L12 17l-5.8 3.2 1.2-6.5L2.600 9.100l6.500-.9z"/></svg></div><div class="sbig done"><span class="n">2</span><svg class="starfill" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.2l2.9 6 6.5.9-4.8 4.6 1.2 6.5L12 17l-5.8 3.2 1.2-6.5L2.600 9.100l6.500-.9z"/></svg></div><div class="sbig done"><span class="n">3</span><svg class="starfill" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.2l2.9 6 6.5.9-4.8 4.6 1.2 6.5L12 17l-5.8 3.2 1.2-6.5L2.600 9.100l6.500-.9z"/></svg></div><div class="sbig done"><span class="n">4</span><svg class="starfill" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.2l2.9 6 6.5.9-4.8 4.6 1.2 6.5L12 17l-5.8 3.2 1.2-6.5L2.600 9.100l6.500-.9z"/></svg></div><div class="sbig done"><span class="n">5</span><svg class="starfill" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.2l2.9 6 6.5.9-4.8 4.6 1.2 6.5L12 17l-5.8 3.2 1.2-6.5L2.600 9.100l6.500-.9z"/></svg></div><div class="sbig done"><span class="n">6</span><svg class="starfill" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.2l2.9 6 6.5.9-4.8 4.6 1.2 6.5L12 17l-5.8 3.2 1.2-6.5L2.600 9.100l6.500-.9z"/></svg></div><div class="sbig done"><span class="n">7</span><svg class="starfill" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.2l2.9 6 6.5.9-4.8 4.6 1.2 6.5L12 17l-5.8 3.2 1.2-6.5L2.600 9.100l6.500-.9z"/></svg></div><div class="sbig"><span class="n">8</span></div><div class="sbig"><span class="n">9</span></div><div class="sbig"><span class="n">10</span></div><div class="sbig"><span class="n">11</span></div><div class="sbig"><span class="n">12</span></div><div class="sbig"><span class="n">13</span></div><div class="sbig"><span class="n">14</span></div><div class="sbig"><span class="n">15</span></div><div class="sbig"><span class="n">16</span></div><div class="sbig"><span class="n">17</span></div><div class="sbig"><span class="n">18</span></div><div class="sbig"><span class="n">19</span></div><div class="sbig last"><span class="n">20</span><span class="icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="f" d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></span></div></div></div><footer class="reward"><span class="icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="f" d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></span><div class="reward-text"><small>Reward</small><strong dir="auto">A morning at the duck pond</strong></div></footer></div></section>
+<section class="page theme-crayon layout-stickers" style="--w:210mm;--h:297mm;--k:1.0000;--cols:5;--bs:9.20em;--sg:1em;--pc:var(--p1)"><div class="sheet"><header class="head"><div class="head-text"><h1 class="title" dir="auto">Potty stars</h1><p class="sub" dir="auto">One star for every try. Twenty stars and the prize is yours.</p></div></header><div class="who-big"><span class="disc" dir="auto">T</span><strong class="name" dir="auto">Theo’s star chart</strong></div><div class="stage" data-fit><div class="sgrid"><div class="sbig done"><span class="n">1</span><svg class="starfill" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.2l2.9 6 6.5.9-4.8 4.6 1.2 6.5L12 17l-5.8 3.2 1.2-6.5L2.600 9.100l6.500-.9z"/></svg></div><div class="sbig done"><span class="n">2</span><svg class="starfill" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.2l2.9 6 6.5.9-4.8 4.6 1.2 6.5L12 17l-5.8 3.2 1.2-6.5L2.600 9.100l6.500-.9z"/></svg></div><div class="sbig done"><span class="n">3</span><svg class="starfill" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.2l2.9 6 6.5.9-4.8 4.6 1.2 6.5L12 17l-5.8 3.2 1.2-6.5L2.600 9.100l6.500-.9z"/></svg></div><div class="sbig"><span class="n">4</span></div><div class="sbig"><span class="n">5</span></div><div class="sbig"><span class="n">6</span></div><div class="sbig"><span class="n">7</span></div><div class="sbig"><span class="n">8</span></div><div class="sbig"><span class="n">9</span></div><div class="sbig"><span class="n">10</span></div><div class="sbig"><span class="n">11</span></div><div class="sbig"><span class="n">12</span></div><div class="sbig"><span class="n">13</span></div><div class="sbig"><span class="n">14</span></div><div class="sbig"><span class="n">15</span></div><div class="sbig"><span class="n">16</span></div><div class="sbig"><span class="n">17</span></div><div class="sbig"><span class="n">18</span></div><div class="sbig"><span class="n">19</span></div><div class="sbig last"><span class="n">20</span><span class="icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="f" d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></span></div></div></div><footer class="reward"><span class="icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="f" d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></span><div class="reward-text"><small>Reward</small><strong dir="auto">A morning at the duck pond</strong></div></footer></div></section>
+<script>(function(){function over(p){var o=false;p.querySelectorAll('[data-fit]').forEach(function(e){if(e.scrollHeight>e.clientHeight+1||e.scrollWidth>e.clientWidth+1)o=true;});return o;}
+function fit(){var bad=0;document.querySelectorAll('.page').forEach(function(p){var s=1;p.style.setProperty('--scale','1');while(over(p)&&s>0.5){s=Math.round((s-0.03)*100)/100;p.style.setProperty('--scale',String(s));}p.setAttribute('data-scale',String(s));if(over(p))bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

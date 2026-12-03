@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/chorechart-md/main/schema/chorechart-md.schema.json",
+  "title": "The Hartley house",
+  "subtitle": "Tick a box when the job is done. Add up your points on Sunday.",
+  "theme": "crayon",
+  "paper": "a4",
+  "weekStart": "mon",
+  "weekOf": "2026-03-02",
+  "people": [
+    { "name": "Maya", "goal": 24, "prize": "Pick the film" },
+    { "name": "Leo", "goal": 24, "prize": "Pick the film" },
+    { "name": "Sam" },
+    { "name": "Priya" }
+  ],
+  "chores": [
+    { "name": "Make my bed", "icon": "bed", "who": ["Maya", "Leo"] },
+    { "name": "Brush teeth", "icon": "teeth", "who": ["Maya", "Leo"] },
+    { "name": "Feed the cat", "icon": "pet", "points": 2, "who": ["Maya", "Leo"], "rotate": true },
+    { "name": "Set the table", "icon": "table", "points": 2, "days": "weekdays", "who": ["Maya", "Leo"], "rotate": true },
+    { "name": "Water the plants", "icon": "plants", "points": 2, "days": ["wed", "sat"], "who": ["Maya", "Leo"], "rotate": true },
+    { "name": "Cook dinner", "icon": "cook", "points": 3, "days": ["mon", "wed", "fri"], "who": ["Sam", "Priya"], "rotate": true },
+    { "name": "Wash the dishes", "icon": "dishes", "points": 2, "days": "weekdays", "who": ["Sam", "Priya"], "rotate": true },
+    { "name": "Bins out", "icon": "trash", "points": 2, "days": ["tue", "fri"], "who": ["Sam"] },
+    { "name": "Laundry", "icon": "laundry", "points": 3, "days": ["sat"], "who": ["Priya"] }
+  ],
+  "reward": { "prize": "Family film night on Sunday" }
+}

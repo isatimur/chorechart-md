@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Chore Chart",
+      "description": "Turn a short JSON file into chore and reward charts kids actually use.",
+      "skills": ["chorechart-md"]
+    }
+  ]
+}

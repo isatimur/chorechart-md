@@ -1,0 +1,12 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/chorechart-md/main/schema/chorechart-md.schema.json",
+  "title": "Potty stars",
+  "subtitle": "One star for every try. Twenty stars and the prize is yours.",
+  "theme": "crayon",
+  "paper": "a4",
+  "people": [
+    { "name": "Poppy", "stars": 7 },
+    { "name": "Theo", "stars": 3 }
+  ],
+  "stickers": { "boxes": 20, "prize": "A morning at the duck pond" }
+}

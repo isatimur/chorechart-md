@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Chore Chart social preview</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&amp;family=Figtree:wght@500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: linear-gradient(180deg, #e8eef0, #dae4e8); color: #17222b; font-family: "Figtree", system-ui, sans-serif; position: relative; }
+  .copy { position: absolute; left: 76px; top: 0; bottom: 0; width: 640px; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+  .name { font: 500 24px/1 "JetBrains Mono", ui-monospace, monospace; color: #ff5a4e; letter-spacing: .04em; }
+  h1 { font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 800; font-size: 96px; line-height: .95; letter-spacing: -.035em; }
+  p { font-size: 31px; line-height: 1.28; color: #435360; max-width: 590px; font-weight: 500; }
+  .tags { font: 500 20px/1 "JetBrains Mono", ui-monospace, monospace; display: flex; gap: 14px; margin-top: 6px; }
+  .tags span { background: #17222b; color: #fff; padding: 9px 14px; border-radius: 999px; }
+  .sheet { position: absolute; width: 330px; background: #fff; box-shadow: 0 2px 3px rgba(23,34,43,.2), 0 26px 50px rgba(23,34,43,.32); }
+  .sheet img { display: block; width: 100%; }
+  .back { right: 70px; top: 70px; transform: rotate(5deg); }
+  .front { right: 330px; top: 44px; transform: rotate(-4deg); }
+  .magnet { position: absolute; top: -12px; left: 50%; margin-left: -17px; width: 34px; height: 34px; border-radius: 50%; box-shadow: inset -4px -5px 8px rgba(0,0,0,.22), inset 3px 3px 6px rgba(255,255,255,.45), 0 5px 8px rgba(0,0,0,.3); }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <div class="name">chorechart-md</div>
+    <h1>Chore Chart</h1>
+    <p>Turn a short JSON file into chore and reward charts kids actually use.</p>
+    <div class="tags"><span>agent skill</span><span>zero-dep CLI</span><span>5 themes</span></div>
+  </div>
+  <div class="sheet back"><span class="magnet" style="background:#1f9bff"></span><img src="../../site/shots/potty-stars.jpg" alt=""></div>
+  <div class="sheet front"><span class="magnet" style="background:#ff5a4e"></span><img src="../../site/shots/family-of-four-crayon.jpg" alt=""></div>
+</body>
+</html>

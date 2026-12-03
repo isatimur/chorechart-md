@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chore Chart · chorechart-md</title>
+<meta name="description" content="Turn a short JSON file into chore and reward charts kids actually use. An agent skill and a zero-dependency CLI. Five themes, print-ready A4 and Letter.">
+<meta name="theme-color" content="#e8eef0">
+<link rel="canonical" href="https://isatimur.github.io/chorechart-md/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Chore Chart · chorechart-md">
+<meta property="og:description" content="Turn a short JSON file into chore and reward charts kids actually use.">
+<meta property="og:url" content="https://isatimur.github.io/chorechart-md/">
+<meta property="og:image" content="https://isatimur.github.io/chorechart-md/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&amp;family=Figtree:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="#top"><span class="dot" aria-hidden="true"></span>chorechart-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="https://github.com/isatimur/chorechart-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Agent skill + CLI</p>
+        <h1>Chore charts kids actually use.</h1>
+        <p class="lede">Turn a short JSON file into chore and reward charts kids actually use.</p>
+        <p class="sub">Name the people and the chores. The engine works out who does what each week, adds up the points and prints a fridge sheet, a small card for each child, and a star chart.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install it</a>
+          <a class="btn btn-quiet" href="#examples">See the examples</a>
+        </div>
+      </div>
+      <div class="fridge" aria-label="Rendered chart pinned to a fridge door">
+        <figure class="sheet sheet-back">
+          <span class="magnet m-blue" aria-hidden="true"></span>
+          <img src="shots/potty-stars.jpg" width="1000" height="1414" alt="A star chart page in the crayon theme: twenty round boxes, seven already filled with gold stars, and a reward box at the end." loading="eager">
+        </figure>
+        <figure class="sheet sheet-front">
+          <span class="magnet m-red" aria-hidden="true"></span>
+          <span class="magnet m-yellow" aria-hidden="true"></span>
+          <img src="shots/family-of-four-crayon.jpg" width="1000" height="1414" alt="A weekly chore chart for a family of four in the crayon theme: a block for each person with chores, seven day boxes and a points total." loading="eager">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <h2 id="how-h">How it works</h2>
+      <ol class="steps">
+        <li><span class="n">1</span><h3>Say who and what</h3><p>Tell your agent the names, the chores and the prizes. It writes a short JSON file. It never invents a name or a date.</p></li>
+        <li><span class="n">2</span><h3>Pick a look</h3><p>The skill shows your chart in three themes side by side. You choose one, or ask for any of the five.</p></li>
+        <li><span class="n">3</span><h3>Print it</h3><p>One HTML file, ready for A4 or US Letter. Print it, or save it as a PDF. Next week, the chores move along by themselves.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="wrap layouts" aria-labelledby="lay-h">
+    <h2 id="lay-h">Three sheets from one file</h2>
+    <div class="trio">
+      <figure><img src="shots/family-of-four-crayon.jpg" width="1000" height="1414" alt="The fridge chart: people, chores and seven day boxes with a totals row." loading="lazy"><figcaption><b>Fridge chart</b> People, chores and days, with day totals and a reward bar.</figcaption></figure>
+      <figure><img src="shots/family-of-four-cards.jpg" width="1000" height="1414" alt="A sheet of four small cards, one for each family member, with chores, day boxes and a row of twenty star boxes." loading="lazy"><figcaption><b>Cards</b> Four small cards a sheet. Cut them out and hand one to each child.</figcaption></figure>
+      <figure><img src="shots/potty-stars.jpg" width="1000" height="1414" alt="A full-page star chart with twenty round boxes and a reward at the end." loading="lazy"><figcaption><b>Star chart</b> Twenty boxes to a reward. Set any number from 4 to 40.</figcaption></figure>
+    </div>
+    <ul class="facts">
+      <li><b>Rotation</b> Chores that rotate move one place each week, so shares stay fair.</li>
+      <li><b>Points</b> Each chore has a point value. The chart totals every day and every week.</li>
+      <li><b>Language</b> Weekday names follow your language. Arabic and Hebrew print right to left.</li>
+      <li><b>20 icons</b> Bed, dishes, plants, pet, bins, toys, homework, teeth and more. All drawn inline.</li>
+    </ul>
+  </section>
+
+  <section class="band band-dark" id="themes" aria-labelledby="th-h">
+    <div class="wrap">
+      <h2 id="th-h">Five themes</h2>
+      <p class="band-lede">Each theme has its own type and its own shapes. The same chart, five ways.</p>
+      <ul class="gallery">
+        <li><img src="shots/family-of-four-crayon.jpg" width="1000" height="1414" alt="Crayon theme: a rainbow stripe, rounded boxes and a tilted yellow week badge." loading="lazy"><p><b>crayon</b> Bright and round. For ages 4 to 9.</p></li>
+        <li><img src="shots/family-of-four-nordic.jpg" width="1000" height="1414" alt="Nordic theme: a light grey page, a thin frame, hairlines and round tick circles." loading="lazy"><p><b>nordic</b> Quiet and airy. Soft serif type.</p></li>
+        <li><img src="shots/family-of-four-cosmos.jpg" width="1000" height="1414" alt="Cosmos theme: a deep navy sky with stars, glowing boxes and planet badges." loading="lazy"><p><b>cosmos</b> Space adventure. Uses a lot of ink.</p></li>
+        <li><img src="shots/family-of-four-chalk.jpg" width="1000" height="1414" alt="Chalk theme: a green chalkboard in a wooden frame with handwritten headings." loading="lazy"><p><b>chalk</b> Classroom board. Uses a lot of ink.</p></li>
+        <li><img src="shots/family-of-four-minimal.jpg" width="1000" height="1414" alt="Minimal theme: black on white with square boxes and one lime highlight." loading="lazy"><p><b>minimal</b> For teens and flatmates.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="wrap" id="install" aria-labelledby="in-h">
+    <h2 id="in-h">Install</h2>
+    <div class="install">
+      <div class="box">
+        <h3>Claude Code</h3>
+        <pre><code>/plugin marketplace add isatimur/chorechart-md
+/plugin install chorechart-md@chorechart-md</code></pre>
+      </div>
+      <div class="box">
+        <h3>Cursor, Codex and other agents</h3>
+        <pre><code>npx skills add isatimur/chorechart-md</code></pre>
+      </div>
+      <div class="box">
+        <h3>Command line (Node 20 or newer)</h3>
+        <pre><code>npx github:isatimur/chorechart-md render chart.json --out chart.html</code></pre>
+      </div>
+    </div>
+    <p class="note">Then ask: <q>Make a chore chart for Maya and Leo. Feed the cat and set the table swap each week. Twenty points wins a film night.</q></p>
+  </section>
+
+  <section class="band" id="examples" aria-labelledby="ex-h">
+    <div class="wrap">
+      <h2 id="ex-h">Examples</h2>
+      <p class="band-lede">Every person and place here is made up. Open one to see the print page.</p>
+      <ul class="examples">
+        <li><a href="examples/family-of-four.html"><img src="shots/family-of-four.jpg" width="1000" height="1414" alt="Family of four chart in the crayon theme." loading="lazy"><span><b>Family of four</b> Kids and parents, one chart.</span></a></li>
+        <li><a href="examples/sibling-rotation.html"><img src="shots/sibling-rotation.jpg" width="1000" height="1414" alt="Two siblings rotation chart in the nordic theme on US Letter paper." loading="lazy"><span><b>Two siblings</b> Jobs swap each week. Two sheets.</span></a></li>
+        <li><a href="examples/shared-flat.html"><img src="shots/shared-flat.jpg" width="1000" height="1414" alt="Shared flat rota for four adults in the minimal theme." loading="lazy"><span><b>Shared flat</b> A rota for four adults.</span></a></li>
+        <li><a href="examples/potty-stars.html"><img src="shots/potty-stars.jpg" width="1000" height="1414" alt="Potty star chart in the crayon theme." loading="lazy"><span><b>Potty stars</b> A star chart for each child.</span></a></li>
+        <li><a href="examples/reading-stars.html"><img src="shots/reading-stars.jpg" width="1000" height="1414" alt="Reading mission star chart in the cosmos theme, thirty boxes." loading="lazy"><span><b>Reading mission</b> Thirty boxes, space theme.</span></a></li>
+        <li><a href="examples/classroom-jobs.html"><img src="shots/classroom-jobs.jpg" width="1000" height="1414" alt="Classroom jobs chart for four table teams in the chalk theme." loading="lazy"><span><b>Classroom jobs</b> Four teams, four weeks.</span></a></li>
+        <li><a href="examples/family-ar.html"><img src="shots/family-ar.jpg" width="1000" height="1414" alt="An Arabic chore chart printed right to left in the nordic theme." loading="lazy"><span><b>Arabic chart</b> Right to left, local weekday names.</span></a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="more"><b>More agent skills</b>
+      <a href="https://github.com/isatimur/presentation-md">presentation-md</a>
+      <a href="https://github.com/isatimur/menu-md">menu-md</a>
+      <a href="https://github.com/isatimur/invoice-md">invoice-md</a>
+      <a href="https://github.com/isatimur/certificate-md">certificate-md</a>
+    </p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/chorechart-md">Source on GitHub</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

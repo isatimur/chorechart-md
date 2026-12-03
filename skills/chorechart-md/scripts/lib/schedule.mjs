@@ -49,7 +49,7 @@ export function poolOf(doc, chore) {
  */
 export function assign(doc, rotationWeek = 0) {
   const seen = new Map();
-  return doc.chores.map((chore) => {
+  return (doc.chores ?? []).map((chore) => {
     const pool = poolOf(doc, chore);
     if (!chore.rotate || pool.length < 2) return pool;
     const key = pool.join(',');
@@ -87,7 +87,7 @@ export function buildWeek(doc, pageIndex = 0) {
   const owners = assign(doc, rotationWeek);
   const people = doc.people.map((person, index) => {
     const chores = [];
-    doc.chores.forEach((chore, ci) => {
+    (doc.chores ?? []).forEach((chore, ci) => {
       if (!owners[ci].includes(index)) return;
       const days = choreDays(chore);
       chores.push({ chore, points: chorePoints(chore), on: order.map((k) => days.has(k)) });

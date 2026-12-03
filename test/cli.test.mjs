@@ -73,6 +73,7 @@ test('render, preview and week: errors and output', () => {
   assert.equal(week.status, 0);
   assert.match(week.stdout, /Week 2/);
   assert.equal(run(['week', example, '--weeks', '99']).status, 2);
+  assert.equal(run(['week', stars]).status, 0); // a star chart has no chores: no crash
   assert.equal(run(['fly']).status, 2);
 });
 
